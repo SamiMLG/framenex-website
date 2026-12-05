@@ -76,4 +76,4 @@ github.com → Settings → Developer settings → **Fine-grained personal acces
 Open cms.framenex.com → choose the option to sign in with an access token (instead of "Sign in with GitHub") → paste the token. The browser remembers it.
 
 ## Videos
-Hero videos live in the separate repository **framenex-videos** (videos.framenex.com). See its README.
+Hero videos live in the separate repository **framenex-videos** (media.framenex.com). See its README.

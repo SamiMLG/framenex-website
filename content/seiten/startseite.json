@@ -14,11 +14,11 @@
     "untertitel": "Video, Fotografie, Drohnenaufnahmen und Postproduktion für Unternehmen, Events und besondere Projekte – einzeln buchbar oder kombiniert.",
     "buttonPrimaer": "Kostenloses Erstgespräch",
     "buttonSekundaer": "Leistungen ansehen",
-    "poster": "compressed/video_loading.webp",
-    "posterMobil": "compressed/hero-poster-mobile.webp",
-    "videoAv1": "https://videos.framenex.com/video_av1.webm",
-    "videoH265": "https://videos.framenex.com/video_h265.mp4",
-    "videoH264": "https://videos.framenex.com/video_h264.mp4"
+    "poster": "compressed/hero-poster-2026-12.webp",
+    "posterMobil": "compressed/hero-poster-2026-12-mobile.webp",
+    "videoAv1": "https://media.framenex.com/video_av1.webm",
+    "videoH265": "https://media.framenex.com/video_h265.mp4",
+    "videoH264": "https://media.framenex.com/video_h264.mp4"
   },
   "leistungen": {
     "eyebrow": "Leistungen",
