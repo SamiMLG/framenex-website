@@ -21,7 +21,9 @@ permalink: index.html
 </div>
 <div aria-hidden="true" class="hero-shade"></div>
 <div class="hero-content">
+{%- if hero.eyebrow %}
 <p class="hero-eyebrow">{{ hero.eyebrow }}</p>
+{%- endif %}
 <h1 id="hero-title"><span class="hero-brand">{{ hero.titelMarke }}</span> {{ hero.titel }}</h1>
 <p class="hero-subtitle">{{ hero.untertitel }}</p>
 <div class="btn-row">

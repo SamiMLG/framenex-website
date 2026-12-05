@@ -236,6 +236,8 @@ collections:
               - label: Kleine Zeile oben
                 name: eyebrow
                 widget: string
+                required: false
+                hint: Leer lassen, um die Zeile auszublenden.
               - label: Markenname (farbig)
                 name: titelMarke
                 widget: string
