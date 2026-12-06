@@ -2,7 +2,10 @@
   "seo": {
     "titel": "Leistungen – Video, Foto, Drohne & Postproduktion | Framenex",
     "beschreibung": "Alle Framenex Leistungen im Überblick: Videoproduktion, Fotografie, Drohnenaufnahmen und Postproduktion – einzeln buchbar in Wien, Niederösterreich und österreichweit.",
-    "bild": "compressed/lostyou/lostyou3.webp"
+    "bild": "compressed/lostyou/lostyou3.webp",
+    "schemaName": "",
+    "ogTitel": "",
+    "ogBeschreibung": ""
   },
   "hero": {
     "h1": "Film, Foto und neue Perspektiven.",
@@ -45,8 +48,8 @@
       "linkText": "Zur Postproduktion",
       "text": "Aus Rohmaterial entsteht eine präzise erzählte, stimmige und kanalgerechte finale Version.",
       "stichworte": "Videoschnitt · Color Grading · Sounddesign · Untertitel · Social Clips · VFX",
-      "bild": "compressed/lostyou/lostyou3.webp",
-      "bildMobil": "compressed/lostyou/lostyou3-mobile.webp",
+      "bild": "/media/Übersicht-postproduktion.jpg",
+      "bildMobil": "/media/Übersicht-postproduktion.jpg",
       "alt": "Filmstill als Beispiel für Postproduktion"
     }
   ],
