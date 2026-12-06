@@ -36,9 +36,7 @@ collections:
       - label: Titel
         name: title
         widget: string
-      - label: Kurzname für die Adresse (klein
-        ohne Leerzeichen: null
-        z. B. „hochzeit-mueller“): null
+      - label: "Kurzname für die Adresse (klein, ohne Leerzeichen, z. B. „hochzeit-mueller“)"
         name: id
         widget: string
         pattern:
@@ -96,8 +94,7 @@ collections:
           - label: Bildbeschreibung
             name: alt
             widget: string
-          - label: Bildausschnitt (optional
-            z. B. „50% 40%“): null
+          - label: "Bildausschnitt (optional, z. B. „50% 40%“)"
             name: position
             widget: string
             required: false
@@ -209,8 +206,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -253,25 +249,20 @@ collections:
               - label: Button 2
                 name: buttonSekundaer
                 widget: string
-              - label: Standbild Desktop (erstes Videobild
-                16:9): null
+              - label: "Standbild Desktop (erstes Videobild, 16:9)"
                 name: poster
                 widget: image
-              - label: Standbild Handy (optional
-                sonst automatisch 9:16 aus dem Desktop-Bild): null
+              - label: "Standbild Handy (optional, sonst automatisch 9:16 aus dem Desktop-Bild)"
                 name: posterMobil
                 widget: image
                 required: false
-              - label: Video AV1 (.webm
-                Adresse): null
+              - label: "Video AV1 (.webm, Adresse)"
                 name: videoAv1
                 widget: string
-              - label: Video HEVC (.mp4
-                Adresse): null
+              - label: "Video HEVC (.mp4, Adresse)"
                 name: videoH265
                 widget: string
-              - label: Video H.264 (.mp4
-                Adresse): null
+              - label: "Video H.264 (.mp4, Adresse)"
                 name: videoH264
                 widget: string
           - label: Leistungen
@@ -427,8 +418,7 @@ collections:
               - label: Porträt schwarz-weiß (4:5)
                 name: portraitSw
                 widget: image
-              - label: Porträt Farbe (4:5
-                gleicher Ausschnitt): null
+              - label: "Porträt Farbe (4:5, gleicher Ausschnitt)"
                 name: portraitFarbe
                 widget: image
               - label: Bildbeschreibung
@@ -478,8 +468,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -672,8 +661,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -866,8 +854,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -1060,8 +1047,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -1254,8 +1240,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -1384,8 +1369,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -1422,8 +1406,7 @@ collections:
               - label: Titel
                 name: titel
                 widget: string
-              - label: Sprungmarke (klein
-                ohne Leerzeichen): null
+              - label: "Sprungmarke (klein, ohne Leerzeichen)"
                 name: id
                 widget: string
                 pattern:
@@ -1462,8 +1445,7 @@ collections:
               - label: Seitentitel (Browser-Tab & Google)
                 name: titel
                 widget: string
-              - label: Beschreibung (Google-Snippet
-                ca. 150 Zeichen): null
+              - label: "Beschreibung (Google-Snippet, ca. 150 Zeichen)"
                 name: beschreibung
                 widget: text
               - label: Vorschaubild für Social Media
@@ -1510,8 +1492,7 @@ collections:
               - label: Website
                 name: url
                 widget: string
-              - label: Logo (PNG/WebP
-                am besten ohne Rand): null
+              - label: "Logo (PNG/WebP, am besten ohne Rand)"
                 name: logo
                 widget: image
               - label: Darstellung
@@ -1535,8 +1516,7 @@ collections:
             summary: "{{fields.label}}"
             hint: Der erste Eintrag muss „all“ / „Alle“ bleiben.
             fields:
-              - label: Kennung (klein
-                ohne Leerzeichen): null
+              - label: "Kennung (klein, ohne Leerzeichen)"
                 name: id
                 widget: string
                 pattern:
