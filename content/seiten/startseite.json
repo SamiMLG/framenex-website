@@ -37,8 +37,8 @@
         "seite": "fotografie",
         "titel": "Fotografie",
         "text": "Unternehmen, Events, Hochzeiten, Portraits, Architektur und Bau.",
-        "bild": "/media/post-produktion.jpg",
-        "bildMobil": "/media/post-produktion.jpg",
+        "bild": "compressed/hochzeit/hochzeit2.webp",
+        "bildMobil": "compressed/hochzeit/hochzeit2-600.webp",
         "alt": "Hochzeitsfotografie von Framenex"
       },
       {
