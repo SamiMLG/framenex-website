@@ -29,8 +29,8 @@
         "seite": "videoproduktion",
         "titel": "Videoproduktion",
         "text": "Imagefilm, Werbefilm, Social Media, Event-, Hochzeits- und Kurzfilm.",
-        "bild": "compressed/lostyou/lostyou3.webp",
-        "bildMobil": "compressed/lostyou/lostyou3-mobile.webp",
+        "bild": "/media/videoproduktion.jpg",
+        "bildMobil": "/media/videoproduktion.jpg",
         "alt": "Szene aus dem Framenex Kurzfilm Lost You"
       },
       {
