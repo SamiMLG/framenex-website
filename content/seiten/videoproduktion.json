@@ -3,14 +3,16 @@
     "titel": "Videoproduktion Wien & Niederösterreich | Framenex",
     "beschreibung": "Videoproduktion bei Framenex: Imagefilm, Werbefilm, Social Media Videos, Reels, Eventfilme, Aftermovies, Produktvideos, Hochzeitsfilme und individuelle Videoprojekte.",
     "bild": "compressed/lostyou/lostyou3.webp",
-    "schemaName": "Videoproduktion bei Framenex"
+    "schemaName": "Videoproduktion bei Framenex",
+    "ogTitel": "",
+    "ogBeschreibung": ""
   },
   "hero": {
     "h1": "Videoproduktion in Wien & Niederösterreich",
-    "leistung": "Videoproduktion",
     "lead": "Imagefilme, Werbefilme, Social-Media-Videos und Eventfilme für Unternehmen, Marken und private Projekte – vom Konzept bis zum fertigen 4K-Film. Auch ohne Fotopaket buchbar.",
-    "bild": "compressed/lostyou/lostyou3.webp",
-    "bildMobil": "compressed/lostyou/lostyou3-mobile.webp",
+    "leistung": "Videoproduktion",
+    "bild": "/media/Videografie_1.png",
+    "bildMobil": "/media/Videografie_1.png",
     "alt": "Cineastische Videoproduktion von Framenex"
   },
   "umfang": {
@@ -75,14 +77,14 @@
     ],
     "bilder": [
       {
-        "bild": "compressed/lostyou/lostyou2.webp",
-        "bildMobil": "",
-        "alt": "Emotionaler Filmstill aus Lost You"
+        "bild": "/media/videografie_3.png",
+        "bildMobil": "/media/videografie_3.png",
+        "alt": "Foto aus einem Hochzeitsvideo"
       },
       {
-        "bild": "compressed/baumgartner/baumgartner1.webp",
-        "bildMobil": "",
-        "alt": "Videografie bei einem Konzert"
+        "bild": "/media/videografie_2.png",
+        "bildMobil": "/media/videografie_2.png",
+        "alt": "Musikvideodreh von Benjamin Altmann für Madradt Production"
       }
     ]
   },
