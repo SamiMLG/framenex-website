@@ -37,24 +37,24 @@
         "seite": "fotografie",
         "titel": "Fotografie",
         "text": "Unternehmen, Events, Hochzeiten, Portraits, Architektur und Bau.",
-        "bild": "compressed/hochzeit/hochzeit2.webp",
-        "bildMobil": "compressed/hochzeit/hochzeit2-600.webp",
+        "bild": "/media/post-produktion.jpg",
+        "bildMobil": "/media/post-produktion.jpg",
         "alt": "Hochzeitsfotografie von Framenex"
       },
       {
         "seite": "drohnenaufnahmen",
         "titel": "Drohnenaufnahmen",
         "text": "4K-Drohnenvideo und Luftbilder für Immobilien, Events und Baufortschritt.",
-        "bild": "compressed/side-photo-mobile.webp",
-        "bildMobil": "compressed/side-photo-800.webp",
+        "bild": "/media/Drohnenflug.jpg",
+        "bildMobil": "/media/Drohnenflug.jpg",
         "alt": "Drohnenaufnahme eines Bauprojekts in Niederösterreich"
       },
       {
         "seite": "postproduktion",
         "titel": "Postproduktion",
         "text": "Videoschnitt, Color Grading, Sounddesign, Untertitel und VFX.",
-        "bild": "compressed/lostyou/lostyou1.webp",
-        "bildMobil": "compressed/lostyou/lostyou1-mobile.webp",
+        "bild": "/media/post-produktion.jpg",
+        "bildMobil": "/media/post-produktion.jpg",
         "alt": "Filmstill als Beispiel für Color Grading"
       }
     ]
