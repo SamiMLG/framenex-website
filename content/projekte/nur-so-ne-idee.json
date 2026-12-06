@@ -1,0 +1,49 @@
+{
+  "id": "nur-so-ne-idee",
+  "title": "Nur so ne Idee",
+  "lead": "Ein Musikvideo in einer einzigen Einstellung – ohne Schnitt, ohne zweite Chance.",
+  "cardLabel": "Musikvideo · One-Take",
+  "categories": [
+    "filmproduktionen"
+  ],
+  "layout": "standard",
+  "featured": false,
+  "cover": {
+    "src": "/media/videografie_2.png",
+    "alt": "Benjamin Altmann mit Gitarre und Tänzerinnen im lila beleuchteten Saal – Musikvideo „Nur so ne Idee“",
+    "position": "50% 45%"
+  },
+  "meta": {
+    "client": "Benjamin Altmann · für Madradt Production",
+    "service": "Mitarbeit am Set",
+    "industry": "Musik & Kultur"
+  },
+  "description": [
+    "Für das Musikvideo „Nur so ne Idee“ von Benjamin Altmann habe ich Madradt Production am Set unterstützt.",
+    "Das Besondere: Das ganze Video ist ein One-Take – eine einzige durchgehende Einstellung ohne Schnitt. Kamera, Licht, Tänzerinnen und Darsteller müssen dabei vom ersten bis zum letzten Takt perfekt zusammenspielen.",
+    "In zwei Drehtagen wurde das Projekt umgesetzt. Es brauchte etliche Takes, bis der eine perfekte im Kasten war."
+  ],
+  "facts": [
+    "One-Take: eine Einstellung, kein Schnitt",
+    "Drehzeit: 2 Tage",
+    "Produktion: Madradt Production"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/videografie_2.png",
+      "alt": "Benjamin Altmann mit Gitarre, dahinter Tänzerinnen im Saal"
+    },
+    {
+      "type": "image",
+      "src": "/media/nur-so-ne-idee.webp",
+      "alt": "Zwei Darsteller liegen mit Notizzetteln am Parkettboden – Szene aus „Nur so ne Idee“"
+    },
+    {
+      "type": "youtube",
+      "id": "Ti8rGEyXGBU",
+      "title": "Nur so ne Idee – Musikvideo ansehen"
+    }
+  ],
+  "order": 3
+}
