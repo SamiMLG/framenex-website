@@ -3,14 +3,16 @@
     "titel": "Postproduktion, Videoschnitt & Color Grading | Framenex",
     "beschreibung": "Postproduktion bei Framenex: Videoschnitt, Color Grading, Sounddesign, Untertitel, Social Media Clips, VFX und Exporte – auch mit bereits vorhandenem Material.",
     "bild": "compressed/lostyou/lostyou1.webp",
-    "schemaName": "Postproduktion, Videoschnitt & Color Grading"
+    "schemaName": "Postproduktion, Videoschnitt & Color Grading",
+    "ogTitel": "",
+    "ogBeschreibung": ""
   },
   "hero": {
     "h1": "Postproduktion, Videoschnitt & Color Grading",
-    "leistung": "Postproduktion",
     "lead": "Schnitt, Farbe, Ton und fertige Versionen für Werbefilm, Imagefilm, Social Media, Eventfilm und Kurzfilm – auch für bereits gedrehtes, extern produziertes Material.",
-    "bild": "compressed/lostyou/lostyou1.webp",
-    "bildMobil": "compressed/lostyou/lostyou1-mobile.webp",
+    "leistung": "Postproduktion",
+    "bild": "/media/Übersicht-postproduktion.jpg",
+    "bildMobil": "/media/Übersicht-postproduktion.jpg",
     "alt": "Filmstill als Beispiel für Videoschnitt und Color Grading"
   },
   "umfang": {
@@ -57,13 +59,13 @@
     ],
     "bilder": [
       {
-        "bild": "compressed/lostyou/lostyou2.webp",
-        "bildMobil": "",
+        "bild": "/media/post-produktion_1.jpg",
+        "bildMobil": "/media/post-produktion_1.jpg",
         "alt": "Filmstill mit emotionalem Color Grading"
       },
       {
-        "bild": "compressed/lostyou/lostyou3.webp",
-        "bildMobil": "",
+        "bild": "/media/post-produktion.jpg",
+        "bildMobil": "/media/post-produktion.jpg",
         "alt": "Cineastische Szene nach der Postproduktion"
       }
     ]
