@@ -1,0 +1,58 @@
+{
+  "id": "daniel-bonndt-meltdown",
+  "title": "Daniel Bonndt – Meltdown",
+  "lead": "Ein Kurzfilm ohne Budget – gedreht mit Freunden, einer Kamera und viel Ehrgeiz.",
+  "cardLabel": "Kurzfilm · Eigenproduktion",
+  "categories": [
+    "filmproduktionen"
+  ],
+  "layout": "standard",
+  "featured": false,
+  "cover": {
+    "src": "/media/meltdown-1.webp",
+    "alt": "Junger Mann im karierten Hemd, daneben eine Figur in gelber Weste – Szene aus „Daniel Bonndt – Meltdown“",
+    "position": "40% 50%"
+  },
+  "meta": {
+    "client": "Eigenproduktion mit Freunden",
+    "service": "Regie, Kamera & Schnitt",
+    "industry": "Film & Kultur"
+  },
+  "description": [
+    "„Meltdown“ ist der Nachfolger von „Daniel Bonndt – Suffering“ und erschien 2025 auf YouTube. Was als Schulprojekt unter Freunden begann, wurde von Film zu Film professioneller.",
+    "Gedreht wurde ohne Budget – nur mit Freunden vor und hinter der Kamera. Genau bei diesen Projekten habe ich das Filmemachen von Grund auf gelernt: von der Idee über Regie und Kamera bis zum Schnitt."
+  ],
+  "facts": [
+    "Budget: 0 €",
+    "Veröffentlicht: 2025 auf YouTube",
+    "Nachfolger von „Daniel Bonndt – Suffering“"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/meltdown-1.webp",
+      "alt": "Junger Mann im karierten Hemd, eine Hand auf seiner Schulter"
+    },
+    {
+      "type": "image",
+      "src": "/media/meltdown-2.webp",
+      "alt": "Daniel Bonndt mit Sonnenbrille, daneben ein Gewehrlauf"
+    },
+    {
+      "type": "image",
+      "src": "/media/meltdown-3.webp",
+      "alt": "Daniel Bonndt mit Sonnenbrille trinkt aus einem Glas"
+    },
+    {
+      "type": "image",
+      "src": "/media/meltdown-4.webp",
+      "alt": "Daniel Bonndt mit Sonnenbrille an einem Weg am Fluss"
+    },
+    {
+      "type": "youtube",
+      "id": "FrEoTJM-Hc8",
+      "title": "Daniel Bonndt – Meltdown ansehen"
+    }
+  ],
+  "order": 6
+}
