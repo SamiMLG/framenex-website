@@ -1,0 +1,61 @@
+{
+  "id": "hochzeit-fiora-maxi",
+  "title": "Hochzeit Fiora & Maxi",
+  "lead": "Eine Sommerhochzeit mit freier Trauung und Weitblick über die Wachau.",
+  "cardLabel": "Hochzeit · Videografie",
+  "categories": [
+    "hochzeiten",
+    "filmproduktionen"
+  ],
+  "layout": "standard",
+  "featured": true,
+  "cover": {
+    "src": "/media/hochzeit-fiora-maxi-1.webp",
+    "alt": "Fiora und Maxi lachen beim Auszug nach der freien Trauung, Gäste unter Sonnenschirmen",
+    "position": "50% 40%"
+  },
+  "meta": {
+    "client": "Fiora & Maxi",
+    "service": "Hochzeitsfilm & Film der Trauung",
+    "industry": "Hochzeit & Event",
+    "location": "Wachau · Umgebung Krems"
+  },
+  "description": [
+    "Am 17. Juli 2026 haben Fiora und Maxi bei strahlendem Sommerwetter geheiratet – mit freier Trauung unter Sonnenschirmen und Blick über die Hügel rund um Krems.",
+    "Begleitet wurde der ganze Tag: von den Vorbereitungen über die Trauung und das Paarshooting in den Weinbergen bis zur Feier am Abend.",
+    "Neben dem Hochzeitsfilm entstand ein eigener Film der kompletten Trauung – damit kein Wort und keine Reaktion verloren geht."
+  ],
+  "facts": [
+    "Ganztägige Begleitung",
+    "Hochzeitsfilm + Film der kompletten Trauung",
+    "Freie Trauung im Freien"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/hochzeit-fiora-maxi-1.webp",
+      "alt": "Das Brautpaar lacht beim Auszug, Gäste machen Seifenblasen"
+    },
+    {
+      "type": "image",
+      "src": "/media/hochzeit-fiora-maxi-2.webp",
+      "alt": "Die Braut wird zur freien Trauung geführt"
+    },
+    {
+      "type": "image",
+      "src": "/media/hochzeit-fiora-maxi-3.webp",
+      "alt": "Ringtausch bei der freien Trauung mit Blick über die Hügel"
+    },
+    {
+      "type": "image",
+      "src": "/media/hochzeit-fiora-maxi-4.webp",
+      "alt": "Die Braut mit ihren Freundinnen in bunten Kleidern auf der Wiese"
+    },
+    {
+      "type": "image",
+      "src": "/media/hochzeit-fiora-maxi-5.webp",
+      "alt": "Das Brautpaar Hand in Hand in den Weinbergen"
+    }
+  ],
+  "order": 2
+}
