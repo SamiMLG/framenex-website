@@ -48,7 +48,9 @@ async function dimensions(relPath) {
 
 async function generate(relPath, spec) {
   const src = path.join(SRC, relPath);
-  const base = path.basename(relPath, path.extname(relPath)).toLowerCase().replace(/[^a-z0-9-]+/g, "-");
+  // Uploads keep their plain name; other sources get their folder in front so names can't collide.
+  const stem = isUpload(relPath) ? path.basename(relPath, path.extname(relPath)) : relPath.replace(/\.[^.]+$/, "");
+  const base = stem.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
   const name = typeof spec === "number" ? `${base}-${spec}.webp` : `${base}-${spec.width}x${spec.height}.webp`;
   const out = path.join(OUT_GEN, name);
   if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(src).mtimeMs) {
@@ -206,6 +208,45 @@ export default async function () {
     `p.media?.forEach(x=>{"image"===x.type&&x.src&&(x.src=r(x.src,x.mobileSrc),delete x.mobileSrc)})});` +
     `window.FRAMENEX_PROJECTS_CONFIG=Object.freeze({filters:${JSON.stringify(filters)},projects:e})})();\n`;
   const hash = crypto.createHash("sha256").update(projectsJs).digest("hex").slice(0, 10);
+
+  // Referenzen cards are rendered into the HTML (no layout shift, visible without JavaScript),
+  // with responsive card-sized images.
+  const CARD_WIDTHS = [480, 800, 1200];
+  const srcset = async (rel) => {
+    const seen = new Map();
+    for (const w of CARD_WIDTHS) {
+      const g = await generate(rel, w);
+      if (!seen.has(g.width)) seen.set(g.width, g);
+    }
+    const list = [...seen.values()];
+    return { src: list[Math.min(1, list.length - 1)], set: list.map((g) => `${g.src} ${g.width}w`).join(", ") };
+  };
+  const projectCards = [];
+  for (const p of projects) {
+    if (p.hidden) continue;
+    const main = await srcset(clean(p.cover.src));
+    const mobile = clean(p.cover.mobileSrc) ? await srcset(clean(p.cover.mobileSrc)) : null;
+    projectCards.push({
+      id: p.id, title: p.title, lead: p.lead || "", cardLabel: p.cardLabel || "", layout: p.layout || "standard",
+      categories: (p.categories || []).join(" "),
+      hasVideo: (p.media || []).some((m) => m.type === "youtube" && m.id),
+      meta: [["Kunde", p.meta?.client], ["Leistung", p.meta?.service], ["Branche", p.meta?.industry], ["Ort", p.meta?.location]].filter(([, v]) => v),
+      img: { src: main.src.src, srcset: main.set, width: main.src.width, height: main.src.height, alt: p.cover.alt || p.title, position: p.cover.position || "", mobileSrcset: mobile?.set || "" },
+    });
+  }
+  const projectFilters = filters.map((f) => ({
+    ...f,
+    count: f.id === "all" ? projectCards.length : projectCards.filter((c) => c.categories.split(" ").includes(f.id)).length,
+  }));
+  const projectsLd = jsonLd({
+    "@context": "https://schema.org", "@type": "ItemList", name: "Framenex Referenzen",
+    itemListElement: publicProjects.map((p, i) => ({
+      "@type": "ListItem", position: i + 1,
+      item: { "@type": "CreativeWork", name: p.title, description: p.lead, image: new URL(p.cover.src, SITE).href,
+        ...(p.meta.location ? { locationCreated: p.meta.location } : {}),
+        creator: { "@type": "ProfessionalService", name: "Framenex", url: SITE } },
+    })),
+  });
   const projectsScript = `javascript/projects-data-${hash}.min.js`;
 
   // ── Partners ────────────────────────────────────────────────────────
@@ -312,7 +353,7 @@ export default async function () {
   heads.projekte = head({
     key: "projekte", seo: ref.seo, ogUrl: `${SITE}side-pages/projekte`, og: await ogImage(ref.seo.bild), prefix: "../", bodyClass: "projects-page references-page",
     preloads: firstCover ? [{ href: "../" + firstCover.src, media: "", type: "" }] : [],
-    pageScripts: [projectsScript, "javascript/projects-page-v20.min.js"],
+    pageScripts: [projectsScript, "javascript/projects-page-v21.min.js"],
     crumbs: [["Start", SITE], ["Referenzen", `${SITE}side-pages/projekte`]],
   });
 
@@ -335,6 +376,6 @@ export default async function () {
 
   return {
     settings, partners, publicProjects, home, heroPoster, services, serviceNames, leistungen, faqPage, ref, heads,
-    projectsJs, projectsScript,
+    projectsJs, projectsScript, projectCards, projectFilters, projectsLd,
   };
 }

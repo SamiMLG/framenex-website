@@ -17,12 +17,38 @@ permalink: side-pages/projekte.html
 <div class="container">
 <h2 class="eyebrow" id="references-grid-title">Ausgewählte Arbeiten</h2>
 <div class="references-toolbar">
-<div aria-label="Referenzen filtern" class="reference-filters" id="projectFilters" role="group"></div>
-<p aria-live="polite" class="references-result-count" id="projectResultCount"></p>
+<div aria-label="Referenzen filtern" class="reference-filters" id="projectFilters" role="group">
+{%- for f in fnx.projectFilters %}
+<button type="button" class="reference-filter{% if loop.first %} is-active{% endif %}" data-filter="{{ f.id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><span>{{ f.label }}</span><sup>{{ f.count | string | replace(r/^(\d)$/, "0$1") }}</sup></button>
+{%- endfor %}
 </div>
-<div class="references-grid" id="projectGrid"></div>
+<p aria-live="polite" class="references-result-count" id="projectResultCount">{{ fnx.projectCards | length }} Projekte</p>
+</div>
+<div class="references-grid" id="projectGrid">
+{%- for c in fnx.projectCards %}
+<article class="reference-card-wrap reference-card-wrap--{{ c.layout }}" data-categories="{{ c.categories }}" data-project-id="{{ c.id }}">
+<a class="reference-card portfolio-item" href="#projekt={{ c.id }}" data-project-id="{{ c.id }}" aria-haspopup="dialog">
+<div class="reference-card-media">
+<picture>
+{%- if c.img.mobileSrcset %}<source media="(max-width: 767px)" srcset="{{ c.img.mobileSrcset | replace(r/media\//g, '../media/') }}" sizes="100vw">{% endif %}
+<img src="../{{ c.img.src }}" srcset="{{ c.img.srcset | replace(r/media\//g, '../media/') }}" sizes="(max-width: 767px) 100vw, 50vw" alt="{{ c.img.alt }}" width="{{ c.img.width }}" height="{{ c.img.height }}" {% if loop.index <= 2 %}fetchpriority="{{ 'high' if loop.first else 'auto' }}"{% else %}loading="lazy"{% endif %} decoding="async"{% if c.img.position %} style="object-position: {{ c.img.position }};"{% endif %}>
+</picture>
+<span class="reference-card-number">{{ loop.index | string | replace(r/^(\d)$/, "0$1") }}</span>
+<span class="reference-card-open">Projekt öffnen ↗</span>
+{%- if c.hasVideo %}<span class="reference-card-video">Film enthalten</span>{% endif %}
+</div>
+<div class="reference-card-copy">
+<p class="reference-card-label">{{ c.cardLabel }}</p>
+<h2 class="reference-card-title">{{ c.title }}</h2>
+<p class="reference-card-lead">{{ c.lead }}</p>
+<dl class="reference-card-meta">{% for m in c.meta %}<div><dt>{{ m[0] }}</dt><dd>{{ m[1] }}</dd></div>{% endfor %}</dl>
+</div>
+</a>
+</article>
+{%- endfor %}
+</div>
+<script type="application/ld+json">{{ fnx.projectsLd | safe }}</script>
 <p class="references-empty" hidden="" id="projectEmptyState">In dieser Kategorie sind derzeit noch keine Projekte veröffentlicht.</p>
-<noscript><p class="references-noscript">Bitte aktivieren Sie JavaScript, um die Projektgalerie zu verwenden.</p></noscript>
 </div>
 </section>
 {{ contactForm(fnx.settings, "Neue Anfrage über framenex.com – Projekte", "https://framenex.com/side-pages/projekte.html?sent=1") }}

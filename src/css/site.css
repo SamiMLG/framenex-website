@@ -404,7 +404,7 @@ section[id], [id] { scroll-margin-top: calc(var(--nav-height) + 1rem); }
 .reference-filter sup { color: var(--faint); font-size: .72rem; vertical-align: baseline; }
 .reference-filter:hover { border-color: rgba(255, 255, 255, .4); color: #fff; }
 .reference-filter.is-active { background: #fff; border-color: #fff; color: #09090a; }
-.reference-filter.is-active sup { color: rgba(0, 0, 0, .5); }
+.reference-filter.is-active sup { color: rgba(0, 0, 0, .66); }
 .references-result-count { color: var(--faint); font-size: .9rem; }
 .references-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 3rem) clamp(1rem, 2.5vw, 2rem); }
 .reference-card { display: block; }
