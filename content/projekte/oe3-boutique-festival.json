@@ -1,0 +1,62 @@
+{
+  "id": "oe3-boutique-festival",
+  "title": "Ö3 Boutique Festival – Design Days",
+  "lead": "Eine Mehrkameraproduktion mit fünf Kameras und Drohne – live vom Ö3 Boutique Festival.",
+  "cardLabel": "Konzert · Mehrkamera",
+  "categories": [
+    "filmproduktionen"
+  ],
+  "layout": "standard",
+  "featured": false,
+  "cover": {
+    "src": "/media/oe3-boutique-festival-1.webp",
+    "alt": "Band auf der rot beleuchteten Bühne beim Ö3 Boutique Festival, Publikum im Vordergrund",
+    "position": "50% 55%"
+  },
+  "meta": {
+    "client": "Semesterprojekt · USTP St. Pölten, Medientechnik",
+    "service": "Produktionsleitung, Kamera & Drohne",
+    "industry": "Musik & Event",
+    "location": "Design Days Grafenegg, Niederösterreich"
+  },
+  "description": [
+    "Für ein Semesterprojekt im Studiengang Medientechnik an der USTP St. Pölten haben wir uns bewusst ein großes Projekt ausgesucht: das Ö3 Boutique Festival auf den Design Days vom 16. bis 18. Mai 2025.",
+    "Acht Studierende, fünf Kameras und eine Drohne – eine professionelle Mehrkameraproduktion unter echten Festivalbedingungen.",
+    "Ich war die Schnittstelle zwischen unserem Team und der Projektleitung des Festivals. Außerdem habe ich Kameras und Aufnahmeformat festgelegt, bei der Objektivwahl unterstützt, den Transport des Equipments organisiert und selbst Kamera und Drohne geführt.",
+    "Alle Kameras waren Sony-Vollformatkameras mit 10-Bit-Aufzeichnung – für schöne Farben, hohe Bildqualität und vor allem einen einheitlichen Look über alle Perspektiven."
+  ],
+  "facts": [
+    "5 Kameras + Drohne",
+    "Team: 8 Studierende",
+    "Sony Vollformat, 10 Bit",
+    "16.–18. Mai 2025"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/oe3-boutique-festival-1.webp",
+      "alt": "Totale der Bühne mit roter Lichtshow und Publikum"
+    },
+    {
+      "type": "image",
+      "src": "/media/oe3-boutique-festival-2.webp",
+      "alt": "Gitarrist im violetten Gegenlicht, aus der Untersicht gefilmt"
+    },
+    {
+      "type": "image",
+      "src": "/media/oe3-boutique-festival-3.webp",
+      "alt": "Sänger mit Akustikgitarre im grünen Bühnenlicht"
+    },
+    {
+      "type": "image",
+      "src": "/media/oe3-boutique-festival-4.webp",
+      "alt": "Blick von der Bühne über das Publikum, Sänger mit ausgebreiteten Armen"
+    },
+    {
+      "type": "image",
+      "src": "/media/oe3-boutique-festival-5.webp",
+      "alt": "Drohnenaufnahme der Freiluftbühne bei Nacht mit Design-Days-Projektion"
+    }
+  ],
+  "order": 4
+}
