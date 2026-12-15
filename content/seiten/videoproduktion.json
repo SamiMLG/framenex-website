@@ -77,9 +77,9 @@
     ],
     "bilder": [
       {
-        "bild": "/media/videografie_3.png",
-        "bildMobil": "/media/videografie_3.png",
-        "alt": "Foto aus einem Hochzeitsvideo"
+        "bild": "compressed/docks/docks3.webp",
+        "bildMobil": "",
+        "alt": "Luftaufnahme der Baustelle Docks im Village in Wien"
       },
       {
         "bild": "/media/videografie_2.png",

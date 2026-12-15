@@ -65,12 +65,12 @@
     "intro": "Film, Event, Hochzeit und Dokumentation aus Wien und Niederösterreich.",
     "projekte": [
       {
-        "projekt": "lost-you",
-        "label": "Kurzfilm",
-        "titel": "Lost You",
-        "bild": "compressed/lostyou/lostyou3.webp",
-        "bildMobil": "compressed/lostyou/lostyou3-mobile.webp",
-        "alt": "Lost You – Kurzfilm"
+        "projekt": "oe3-boutique-festival",
+        "label": "Konzertaufnahme",
+        "titel": "Ö3 Boutique Festival",
+        "bild": "/media/oe3-boutique-festival-3.webp",
+        "bildMobil": "",
+        "alt": "Konzertaufnahme von Julian le Play beim Ö3 Boutique Festival"
       },
       {
         "projekt": "brueckenbau-per-helikopter",
@@ -81,12 +81,12 @@
         "alt": "Brückenbau per Helikopter"
       },
       {
-        "projekt": "hochzeit-fiora-maxi",
-        "label": "Hochzeitsfilm",
-        "titel": "Fiora & Maxi",
-        "bild": "/media/hochzeit-fiora-maxi-1.webp",
-        "bildMobil": "",
-        "alt": "Hochzeitsfilm Fiora und Maxi – Brautpaar nach der freien Trauung"
+        "projekt": "lost-you",
+        "label": "Kurzfilm",
+        "titel": "Lost You",
+        "bild": "compressed/lostyou/lostyou3.webp",
+        "bildMobil": "compressed/lostyou/lostyou3-mobile.webp",
+        "alt": "Lost You – Kurzfilm"
       }
     ]
   },
