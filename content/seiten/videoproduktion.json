@@ -2,7 +2,7 @@
   "seo": {
     "titel": "Videoproduktion Wien & Niederösterreich | Framenex",
     "beschreibung": "Videoproduktion bei Framenex: Imagefilm, Werbefilm, Social Media Videos, Reels, Eventfilme, Aftermovies, Produktvideos, Hochzeitsfilme und individuelle Videoprojekte.",
-    "bild": "compressed/lostyou/lostyou3.webp",
+    "bild": "/media/oe3-boutique-festival-2.webp",
     "schemaName": "Videoproduktion bei Framenex",
     "ogTitel": "",
     "ogBeschreibung": ""
@@ -82,8 +82,8 @@
         "alt": "Luftaufnahme der Baustelle Docks im Village in Wien"
       },
       {
-        "bild": "/media/videografie_2.png",
-        "bildMobil": "/media/videografie_2.png",
+        "bild": "/media/pexels-feyzayildirimphoto-17794569.jpg",
+        "bildMobil": "/media/pexels-feyzayildirimphoto-17794569.jpg",
         "alt": "Musikvideodreh von Benjamin Altmann für Madradt Production"
       }
     ]
