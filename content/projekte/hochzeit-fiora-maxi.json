@@ -1,8 +1,10 @@
 {
-  "id": "hochzeit-fiora-maxi",
   "title": "Hochzeit Fiora & Maxi",
-  "lead": "Eine Sommerhochzeit mit freier Trauung und Weitblick über die Wachau.",
+  "id": "hochzeit-fiora-maxi",
+  "order": 1,
+  "hidden": true,
   "cardLabel": "Hochzeit · Videografie",
+  "lead": "Eine Sommerhochzeit mit freier Trauung und Weitblick über die Wachau.",
   "categories": [
     "hochzeiten",
     "filmproduktionen"
@@ -11,6 +13,7 @@
   "featured": true,
   "cover": {
     "src": "/media/hochzeit-fiora-maxi-1.webp",
+    "mobileSrc": "",
     "alt": "Fiora und Maxi lachen beim Auszug nach der freien Trauung, Gäste unter Sonnenschirmen",
     "position": "50% 40%"
   },
@@ -31,32 +34,37 @@
     "Langer Film: über 1,5 Stunden",
     "Freie Trauung im Freien"
   ],
+  "externalLink": null,
   "media": [
     {
       "type": "image",
       "src": "/media/hochzeit-fiora-maxi-1.webp",
+      "mobileSrc": "",
       "alt": "Das Brautpaar lacht beim Auszug, Gäste machen Seifenblasen"
     },
     {
       "type": "image",
       "src": "/media/hochzeit-fiora-maxi-2.webp",
+      "mobileSrc": "",
       "alt": "Die Braut wird zur freien Trauung geführt"
     },
     {
       "type": "image",
       "src": "/media/hochzeit-fiora-maxi-3.webp",
+      "mobileSrc": "",
       "alt": "Ringtausch bei der freien Trauung mit Blick über die Hügel"
     },
     {
       "type": "image",
       "src": "/media/hochzeit-fiora-maxi-4.webp",
+      "mobileSrc": "",
       "alt": "Die Braut mit ihren Freundinnen in bunten Kleidern auf der Wiese"
     },
     {
       "type": "image",
       "src": "/media/hochzeit-fiora-maxi-5.webp",
+      "mobileSrc": "",
       "alt": "Das Brautpaar Hand in Hand in den Weinbergen"
     }
-  ],
-  "order": 1
+  ]
 }
