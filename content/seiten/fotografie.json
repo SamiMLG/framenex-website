@@ -2,13 +2,15 @@
   "seo": {
     "titel": "Fotografie Wien & Niederösterreich | Framenex",
     "beschreibung": "Professionelle Fotografie für Unternehmen, Events, Hochzeiten, Portraits, Architektur und Bauprojekte in Wien, Niederösterreich und ganz Österreich.",
-    "bild": "compressed/hochzeit/hochzeit1.webp",
-    "schemaName": "Fotografie in Wien & Niederösterreich"
+    "bild": "/media/Übersicht-Fotografie.jpg",
+    "schemaName": "Fotografie in Wien & Niederösterreich",
+    "ogTitel": "",
+    "ogBeschreibung": ""
   },
   "hero": {
     "h1": "Fotografie in Wien & Niederösterreich",
-    "leistung": "Fotografie",
     "lead": "Professionelle Fotografie für Unternehmen, Events, Hochzeiten und dokumentarische Projekte – authentisch, klar und passend zum Einsatz. Eigenständig oder mit Video kombiniert.",
+    "leistung": "Fotografie",
     "bild": "/media/Übersicht-Fotografie.jpg",
     "bildMobil": "",
     "alt": "Event- und Hochzeitsfotografie von Framenex"
